@@ -1,0 +1,6 @@
+{
+  "name": "StudyMate AI",
+  "description": "Study smarter. Understand deeper. Achieve more. An AI-powered personal study companion for document analysis, tutoring, adaptive quizzes, weakness detection, flashcards, and study planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
